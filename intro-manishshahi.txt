@@ -1,0 +1,3 @@
+hi, my name is manish shahi curent student of shea.
+i am currently on the topic capstone project.
+here in this topic we trying to develop front end.
